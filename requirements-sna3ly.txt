@@ -1,0 +1,63 @@
+
+
+# API & Backend
+fastapi[standard]
+pydantic
+pydantic-settings
+python-multipart
+email-validator
+
+# LLM & Agent Framework
+groq
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Research & External APIs
+tavily-python
+httpx
+aiohttp
+requests
+
+# Database
+sqlalchemy[asyncio]
+psycopg[binary]
+asyncpg
+alembic
+
+# Data Science
+numpy
+pandas
+scipy
+statsmodels
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+shap
+
+# Mathematical Optimization
+ortools
+
+# Utilities
+python-dotenv
+tenacity
+orjson
+loguru
+rich
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# Code Quality
+ruff
+black
+mypy
+
+# Monitoring
+prometheus-client
+sentry-sdk[fastapi]
